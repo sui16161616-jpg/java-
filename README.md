@@ -11,7 +11,7 @@ tutorial_datapack
    main.mcfunction
    reload.mcfunction
 
-  minecraft/tags/function
+  minecraft/tags/function 
    load.json
    tick.json
 
