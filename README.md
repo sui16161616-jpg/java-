@@ -1,8 +1,5 @@
 # java-
 
-#reload.cfunction
-
-say Reloaded!
 
 #load.json
 
