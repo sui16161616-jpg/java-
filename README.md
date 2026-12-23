@@ -1,19 +1,6 @@
 # java-
 
-#pack.mceta
 
-{
-  "pack": {
-    "pack_format": 81,
-    "description": "Tutorial Data Pack"
-  }
-}
-
-#gameover.mcfunction
-
-title @a title {"text":"そして誰もいなくなった","color":"yellow","bold":true}
-
-tag @a add player
 
 #kousenn.mcfunction
 
