@@ -1,6 +1,7 @@
 # java-
 
 #pack.mceta
+
 {
   "pack": {
     "pack_format": 81,
@@ -9,6 +10,7 @@
 }
 
 #gameover.mcfunction
+
 title @a title {"text":"そして誰もいなくなった","color":"yellow","bold":true}
 
 tag @a add player
@@ -19,6 +21,7 @@ execute positioned ^ ^ ^0.1 run particle composter ~ ~1 ~ 0.1 0.1 0.1 0 1 force
 execute positioned ^ ^ ^0.1 run function base:kousenn
 
 #mainmcfunction
+
 execute as @a[scores={death=1..}] run tag @s remove player
 
 execute as @a[scores={death=1..}] run scoreboard players set @s death 0
@@ -46,9 +49,11 @@ execute as @e[type=minecraft:chicken] at @s if entity @e[type=minecraft:ender_dr
 execute as @e[type=minecraft:chicken] at @s if entity @e[type=minecraft:ender_dragon,distance=..7] run summon minecraft:end_crystal
 
 #reload.cfunction
+
 say Reloaded!
 
 #load.json
+
 {
 	"values" : [
 		"base:reload"
@@ -56,6 +61,7 @@ say Reloaded!
 }
 
 #tick.json
+
 {
 	"values" : [
 		"base:main"
