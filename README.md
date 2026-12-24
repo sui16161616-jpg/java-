@@ -1,19 +1,19 @@
-# java-
+# java
 
 #ファイルの構成はこうです
-tutorial_datapack.
+tutorial_datapack
 
- data.
+ data
 
-  base/function.
-   gameover.mcfunction.
-   kousenn.mcfunction.
-   main.mcfunction.
-   reload.mcfunction.
+  base/function
+   gameover.mcfunction
+   kousenn.mcfunction
+   main.mcfunction
+   reload.mcfunction
 
-  minecraft/tags/function.
-   load.json.
-   tick.json.
+  minecraft/tags/function
+   load.json
+   tick.json
 
 
- pack.mcmeta.
+ pack.mcmeta
